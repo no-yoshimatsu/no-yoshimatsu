@@ -85,28 +85,25 @@ product page and video will be added here as they become available.
 | **Remote Option** | Windowsの小窓から、複数のスライドショーウィンドウを画面上の枠に並べたり、まとめて最小化・復帰したりする、スライドショー用のウィンドウ管理リモコンです。<br><br>A compact Windows controller for managing Slideshow windows. Arrange multiple windows in a layout, minimize them together, and restore them in place. |
 | **Standard Explorer Foreground** | GalleryのStandardタブで選んだ画像の保存先を開き、そのファイルを選択した状態でWindowsのエクスプローラーを前面に出す連携ツールです。<br><br>A Windows Explorer integration for the Gallery Standard tab. It opens the selected image’s folder and brings Explorer to the foreground with that file selected. |
 
-**同梱予定のツール**  
-Folder SearchはExtra Networks Drawerに、Standard Explorer ForegroundはGalleryに、それぞれ購入者向けに追加料金なしで同梱する予定です。
+**同梱ツール**  
+Extra Networks Drawerの販売用ZIPには、Folder Search、Blank Selection Fix、VAE / Text Encoder Responsive Fixを任意導入の補助ツールとして追加料金なしで収録しています。Standard Explorer ForegroundはGalleryに追加料金なしで同梱予定です。
 
-**Planned package inclusions**  
-Folder Search is planned for the Extra Networks Drawer package and Standard Explorer Foreground for
-the Gallery package, each at no additional charge to buyers.
+**Package inclusions**  
+The Extra Networks Drawer ZIP includes Folder Search, Blank Selection Fix, and VAE / Text Encoder Responsive Fix as optional tools at no extra charge. Standard Explorer Foreground is planned for the Gallery package at no extra charge.
 
 ************************************************
 
 ## 単体無料ツール · Free standalone tools
 
-次の3本は、購入不要の単体無料ツールとして公開準備中です。
-各ツールの対応環境と導入方法は、公開時に個別のREADMEで案内します。
+次の3本は、単体で無料配布しています。各ツールの対応環境と導入方法は、個別のREADMEをご覧ください。
 
-I'm preparing three tools as free standalone downloads, with no purchase required. Each tool's
-README will list its tested configurations and installation steps when released.
+These three tools are available as free standalone downloads. See each repository’s README for tested configurations and installation instructions.
 
 | 作品・ツール · Tool | 説明 · Description |
 | --- | --- |
-| **Active Tab Highlight** | 選択中のメインタブとサブタブを白く強調して、いま開いている画面を見分けやすくするタブ表示拡張です。<br><br>A tab-highlighting extension that makes the selected main tab and subtab white so it’s easy to see which view is open. |
-| **Prompt Toolbar Layout Fix** | 画面幅の変化に伴い、Prompt All-in-Oneのヘッダーやカテゴリ欄が重なったり横にはみ出したりする問題を補正するレイアウトパッチです。<br><br>A layout patch that prevents Prompt All-in-One headers and category controls from overlapping or overflowing when the prompt area changes width. |
-| **Prompt Color Picker Scroll Fix** | Prompt All-in-Oneで、ブラウザーの保存領域が満杯だと色変更後にタグ一覧が消える問題と、閉じた色選択パレットの位置計算でページのスクロールが重くなる問題を直す修正パッチです。<br><br>A patch for Prompt All-in-One that keeps the tag list visible after a color change when browser storage is full. It also reduces page scrolling overhead from position calculations for closed color pickers. |
+| **[Active Tab Highlight](https://github.com/no-yoshimatsu/sd-webui-active-tab-highlight)** | 選択中のメインタブとサブタブを白く強調して、いま開いている画面を見分けやすくするタブ表示拡張です。<br><br>A tab-highlighting extension that makes the selected main tab and subtab white so it’s easy to see which view is open. |
+| **[Prompt Toolbar Layout Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-toolbar-layout-fix)** | 画面幅の変化に伴い、Prompt All-in-Oneのヘッダーやカテゴリ欄が重なったり横にはみ出したりする問題を補正するレイアウトパッチです。<br><br>A layout patch that prevents Prompt All-in-One headers and category controls from overlapping or overflowing when the prompt area changes width. |
+| **[Prompt Color Picker Scroll Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-color-picker-scroll-fix)** | Prompt All-in-Oneで、ブラウザーの保存領域が満杯だと色変更後にタグ一覧が消える問題と、閉じた色選択パレットの位置計算でページのスクロールが重くなる問題を直す修正パッチです。<br><br>A patch for Prompt All-in-One that keeps the tag list visible after a color change when browser storage is full. It also reduces page scrolling overhead from position calculations for closed color pickers. |
 
 <!-- GitHub Bio 日英どちらかを使用
 JA: Stable Diffusion WebUI向けにGallery、Slideshow、Continuous Generate、Drawer、Floating Viewを制作。WindowsでA1111、Stable Diffusion WebUI Forge、Forge Neo、EasyForgeNeoを検証。
