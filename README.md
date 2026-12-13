@@ -71,7 +71,7 @@ product page and video will be added here as they become available.
 
 | 作品・ツール · Tool | 説明 · Description |
 | --- | --- |
-| **Drawer Favorites** | モデルカードに★やピン留めを付け、お気に入りだけの表示、フォルダー内での手動並べ替え、不要なカードの非表示を追加するDrawerのモデル整理オプションです。<br><br>A model organizer add-on for Drawer. Star or pin model cards, show favorites only, reorder cards within a folder, and hide cards you don’t want to see. |
+| **Drawer Favorites** | モデルカードに★やピン留めを付け、お気に入りだけの表示、フォルダー内での手動並べ替え、不要なカードの非表示を追加するDrawerのモデル整理オプションです。<br><br>A model organizer add-on for Drawer. Star or pin model cards, show favorites only, reorder cards within a folder, and hide cards you don’t want to see.<br><br>[発売通知に登録（予定価格240円）](https://forms.gle/U6xtZTL2ZF6M3tpQ9)<br>[Get a launch email (planned price ¥240)](https://forms.gle/U6xtZTL2ZF6M3tpQ9) |
 | **Folder Search** | Forge系の標準モデル検索で、選んだフォルダー名やパスが検索語として扱われ、その中のモデルだけに絞りきれない場合があります。 フォルダー選択ではその中に絞り、検索欄への入力では全フォルダーからファイル名を探すようにする検索修正パッチです。<br><br>A patch for built-in model search in affected Forge builds, where selecting a folder can use its name or path as a text query. It limits the list to the selected folder when you choose one and searches filenames across folders when you type. |
 | **VAE / Text Encoder Responsive Fix** | 画面が狭くなったとき、VAEとText Encoderの選択欄や候補一覧が画面の右にはみ出す問題を直す、Forge系WebUI向けのレイアウト修正パッチです。<br><br>A layout patch for Forge-based WebUIs that keeps the VAE and Text Encoder selectors and their dropdown lists from extending past the right edge when the page narrows. |
 | **Blank Selection Fix** | Networksなどのボタンで、ラベルをドラッグして文字を選ぶ操作と、クリックしてパネルを開閉する操作が干渉する問題を直すマウス操作の修正パッチです。<br><br>A mouse interaction patch for buttons such as Networks. It prevents dragging to select the label text from interfering with the click that opens or closes the panel. |
