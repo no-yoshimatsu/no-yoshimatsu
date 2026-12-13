@@ -105,6 +105,14 @@ These three tools are available as free standalone downloads. See each repositor
 | **[Prompt Toolbar Layout Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-toolbar-layout-fix)** | 画面幅の変化に伴い、Prompt All-in-Oneのヘッダーやカテゴリ欄が重なったり横にはみ出したりする問題を補正するレイアウトパッチです。<br><br>A layout patch that prevents Prompt All-in-One headers and category controls from overlapping or overflowing when the prompt area changes width. |
 | **[Prompt Color Picker Scroll Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-color-picker-scroll-fix)** | Prompt All-in-Oneで、ブラウザーの保存領域が満杯だと色変更後にタグ一覧が消える問題と、閉じた色選択パレットの位置計算でページのスクロールが重くなる問題を直す修正パッチです。<br><br>A patch for Prompt All-in-One that keeps the tag list visible after a color change when browser storage is full. It also reduces page scrolling overhead from position calculations for closed color pickers. |
 
+************************************************
+
+## 開発を支援する · Support development
+
+[Ko-fiで開発を支援する](https://ko-fi.com/noyoshimatsu)（任意）
+
+[Support development on Ko-fi](https://ko-fi.com/noyoshimatsu) with an optional tip.
+
 <!-- GitHub Bio 日英どちらかを使用
 JA: Stable Diffusion WebUI向けにGallery、Slideshow、Continuous Generate、Drawer、Floating Viewを制作。WindowsでA1111、Stable Diffusion WebUI Forge、Forge Neo、EasyForgeNeoを検証。
 EN: Tools for Stable Diffusion WebUI. Gallery, Slideshow, Continuous Generate, Drawer, Floating View. Windows tests on A1111, WebUI Forge, Forge Neo, EasyForgeNeo.
