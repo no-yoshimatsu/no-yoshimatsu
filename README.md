@@ -2,6 +2,10 @@
 
 [日本語](#日本語) · [English](#english)
 
+> 表示が不自然なときは、ブラウザーの翻訳メニューで「原文を表示」または元の言語を選んでください。
+>
+> If the text looks wrong, choose “Show original” or select the original language in your browser’s translation menu.
+
 ## 日本語
 
 Stable Diffusion WebUI向けに、画像生成や生成画像の整理を支える拡張を個人で制作しています。正式な互換対象はForge Neoで、開発と実機検証にはWindowsのEasyForgeNeoを使っています。
