@@ -23,7 +23,7 @@ Stable Diffusion WebUI向けに、画像生成や生成画像の整理を支え�
 
 **無料配布中のツール**
 
-- [Active Tab Highlight](https://github.com/no-yoshimatsu/sd-webui-active-tab-highlight/releases/tag/v0.1.0) — 選択中のメインタブと対応するサブタブを白く強調します。[紹介と実演](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/active-tab-highlight-)
+- [Active Tab Highlight](https://github.com/no-yoshimatsu/sd-webui-active-tab-highlight/releases/tag/v0.1.0) — 選択中のメインタブと対応するサブタブを白く強調します。[紹介と実演](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/active-tab-highlight-) [日本語デモ](https://youtu.be/hLgrO06vNrk)
 - [Prompt Toolbar Layout Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-toolbar-layout-fix/releases/tag/v0.1.0) — 狭い画面でPrompt All-in-Oneのツールバーやカテゴリ欄が重なる問題を修正します。 [日本語デモ](https://youtu.be/_uR4zos01uE)
 - [Prompt Color Picker Scroll Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-color-picker-scroll-fix/releases/tag/v0.1.0) — タグの色を変えた後に一覧が消える問題と、色選択パレットによるスクロールの重さを修正します。 [日本語デモ](https://youtu.be/vaDK7nhIEQ0)
 
@@ -68,7 +68,7 @@ A collapsible right-hand panel for the Extra Networks model browser. Browse LoRA
 
 **Free downloads**
 
-- [Active Tab Highlight](https://github.com/no-yoshimatsu/sd-webui-active-tab-highlight/releases/tag/v0.1.0) — Highlights the selected main tab and supported subtabs in white. [Project page and demo](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/active-tab-highlight-english)
+- [Active Tab Highlight](https://github.com/no-yoshimatsu/sd-webui-active-tab-highlight/releases/tag/v0.1.0) — Highlights the selected main tab and supported subtabs in white. [Project page and demo](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/active-tab-highlight-english) [English demo](https://youtu.be/ZHk4CCqrAnk)
 - [Prompt Toolbar Layout Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-toolbar-layout-fix/releases/tag/v0.1.0) — Fixes overlapping or overflowing Prompt All-in-One toolbars and category controls in narrow layouts. [English demo](https://youtu.be/u1qzOQAEssU)
 - [Prompt Color Picker Scroll Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-color-picker-scroll-fix/releases/tag/v0.1.0) — Fixes disappearing tags after a color change and reduces scrolling overhead from color pickers. [English demo](https://youtu.be/tNS3bL9nf14)
 
