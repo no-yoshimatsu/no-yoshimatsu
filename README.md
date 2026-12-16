@@ -63,14 +63,14 @@ I build extensions for generating and organizing images in Stable Diffusion WebU
 A collapsible right-hand panel for the Extra Networks model browser. Browse LoRAs and checkpoints while keeping your prompt, generation settings, and live preview in view. You can resize the panel and adjust the thumbnails.
 
 - [Buy on BOOTH · ¥480 JPY digital download](https://booth.pm/en/items/9343795)
-- [Features and installation](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/drawer-guide-english-web) · [Full English demo](https://youtu.be/eMzgzE1nQ6M)
+- [Features and installation](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/drawer-guide-english-web) · [Full English demo](https://youtu.be/iHnX0AiiHcQ)
 - Basic operation was tested on Windows with AUTOMATIC1111 (A1111), Stable Diffusion WebUI Forge, Forge Neo, and EasyForgeNeo. The BOOTH listing covers the tested versions and installation steps.
 
 **Free downloads**
 
-- [Active Tab Highlight](https://github.com/no-yoshimatsu/sd-webui-active-tab-highlight/releases/tag/v0.1.0) — Highlights the selected main tab and supported subtabs in white. [Project page and demo](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/active-tab-highlight-english) [English demo](https://youtu.be/ZHk4CCqrAnk)
-- [Prompt Toolbar Layout Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-toolbar-layout-fix/releases/tag/v0.1.0) — Fixes overlapping or overflowing Prompt All-in-One toolbars and category controls in narrow layouts. [English demo](https://youtu.be/u1qzOQAEssU)
-- [Prompt Color Picker Scroll Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-color-picker-scroll-fix/releases/tag/v0.1.0) — Fixes disappearing tags after a color change and reduces scrolling overhead from color pickers. [English demo](https://youtu.be/tNS3bL9nf14)
+- [Active Tab Highlight](https://github.com/no-yoshimatsu/sd-webui-active-tab-highlight/releases/tag/v0.1.0) — Highlights the selected main tab and supported subtabs in white. [Project page and demo](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/active-tab-highlight-english) [English demo](https://youtu.be/JTNDuK_zIUk)
+- [Prompt Toolbar Layout Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-toolbar-layout-fix/releases/tag/v0.1.0) — Fixes overlapping or overflowing Prompt All-in-One toolbars and category controls in narrow layouts. [English demo](https://youtu.be/N2sreAaQAus)
+- [Prompt Color Picker Scroll Fix](https://github.com/no-yoshimatsu/sd-webui-prompt-color-picker-scroll-fix/releases/tag/v0.1.0) — Fixes disappearing tags after a color change and reduces scrolling overhead from color pickers. [English demo](https://youtu.be/x1frKzqIOcA)
 
 ### Tools included with Drawer and the Favorites add-on
 
