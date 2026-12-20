@@ -12,6 +12,8 @@ Stable Diffusion WebUI向けに、画像生成や生成画像の整理を支え�
 
 [公式サイト](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10) · [YouTubeチャンネル](https://www.youtube.com/@forgeapps-n.y)
 
+[拡張プログラム一覧](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/page-9) · [無料拡張と同梱ツール](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/free-extensions)
+
 ### 販売・無料配布
 
 **Extra Networks Drawer**  
@@ -56,6 +58,8 @@ Gallery／Slideshow向けには、再生リストを保存する **Browse Option
 I build extensions for generating and organizing images in Stable Diffusion WebUI. Forge Neo is the primary compatibility target. I develop and test on EasyForgeNeo for Windows.
 
 [Official website](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/english) · [YouTube channel](https://www.youtube.com/@forgeapps-n.y)
+
+[Extension catalog](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/extension-catalog) · [Free extensions and included tools](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/free-extensions-english)
 
 ### Available now
 
