@@ -19,7 +19,7 @@ Stable Diffusion WebUI向けに、画像生成や生成画像の整理を支え�
 **Extra Networks Drawer**  
 モデル一覧を画面右側の開閉式パネルに表示します。プロンプト、生成設定、生成プレビューを見ながら、LoRAやチェックポイントを探せます。パネル幅やサムネイルの大きさを調整できます。
 
-- [BOOTHで購入 · 480円・ZIPダウンロード](https://booth.pm/ja/items/9343795)
+- [BOOTHで購入 · 480円・ZIPダウンロード](https://booth.pm/ja/items/9343795?utm_source=github&utm_medium=referral&utm_campaign=extra_networks_drawer)
 - [機能と導入案内](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/drawer-web) · [総合デモ](https://youtu.be/dReBnJXHYC4)
 - WindowsのAUTOMATIC1111（A1111）、Stable Diffusion WebUI Forge、Forge Neo、EasyForgeNeoで基本動作を確認しました。検証バージョンと導入手順はBOOTHの商品説明に記載しています。
 
@@ -66,7 +66,7 @@ I build extensions for generating and organizing images in Stable Diffusion WebU
 **Extra Networks Drawer**  
 A collapsible right-hand panel for the Extra Networks model browser. Browse LoRAs and checkpoints while keeping your prompt, generation settings, and live preview in view. You can resize the panel and adjust the thumbnails.
 
-- [Buy on BOOTH · ¥480 JPY digital download](https://booth.pm/en/items/9343795)
+- [Buy on BOOTH · ¥480 JPY digital download](https://booth.pm/en/items/9343795?utm_source=github&utm_medium=referral&utm_campaign=extra_networks_drawer)
 - [Features and installation](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/drawer-guide-english-web) · [Full English demo](https://youtu.be/iHnX0AiiHcQ)
 - Basic operation was tested on Windows with AUTOMATIC1111 (A1111), Stable Diffusion WebUI Forge, Forge Neo, and EasyForgeNeo. The BOOTH listing covers the tested versions and installation steps.
 
