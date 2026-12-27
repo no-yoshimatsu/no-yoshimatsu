@@ -17,7 +17,9 @@ Stable Diffusion WebUI向けに、画像生成や生成画像の整理を支え�
 ### 販売・無料配布
 
 **Extra Networks Drawer**  
-モデル一覧を画面右側の開閉式パネルに表示します。プロンプト、生成設定、生成プレビューを見ながら、LoRAやチェックポイントを探せます。パネル幅やサムネイルの大きさを調整できます。
+Extra Networks Drawerは、LoRAなどのモデル一覧を画面の右側に開く拡張です。プロンプトや生成設定を見ながらモデルを探せます。Checkpoint MergerやCivitai Helperを使っているときも、その画面を開いたまま一覧を見られます。
+
+Expand thumbnailsでモデル一覧を横に広げ、一度に多くのサムネイルを見比べられます。サムネイルの大きさや画像の表示位置も調整できます。WebUI標準のモデル情報をカード一覧と並べて表示し、仕切りを動かして読みやすい幅に調整できます。Expand galleryで生成結果の欄をブラウザーの横幅いっぱいに広げ、生成した画像を大きく確認できます。
 
 - [BOOTHで購入 · 480円・ZIPダウンロード](https://booth.pm/ja/items/9343795?utm_source=github&utm_medium=referral&utm_campaign=extra_networks_drawer)
 - [機能と導入案内](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/drawer-web) · [総合デモ](https://youtu.be/dReBnJXHYC4)
@@ -41,7 +43,7 @@ Stable Diffusion WebUI向けに、画像生成や生成画像の整理を支え�
 Folder SearchとVAE / Text Encoder Responsive FixはForge系向けです。A1111では導入不要です。
 
 **Drawer Favorites（別売予定・240円）**  
-モデルカードに★を付けて絞り込み、ピン留め、手動の並べ替え、非表示ができる追加オプションです。購入希望が十分に集まればBOOTHで別売します。希望登録に支払いや購入義務はありません。[機能紹介・購入希望の登録](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/favorites-)
+Drawer Favoritesは、よく使うモデルを見つけやすくする、Drawerの追加オプションです。カードに★を付けたり、ピン留めしたり、使わないカードを隠したりできます。好きな順番に並べ替えることもでき、カードの並び順だけを保存して、別のパソコンやWebUIで戻せます。使うモデルは、移行先にも別途用意してください。 購入希望が十分に集まればBOOTHで別売します。希望登録に支払いや購入義務はありません。[機能紹介・購入希望の登録](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/favorites-)
 
 ### 開発・検証中の制作実績
 
@@ -65,7 +67,9 @@ I build extensions for generating and organizing images in Stable Diffusion WebU
 ### Available now
 
 **Extra Networks Drawer**  
-A collapsible right-hand panel for the Extra Networks model browser. Browse LoRAs and checkpoints while keeping your prompt, generation settings, and live preview in view. You can resize the panel and adjust the thumbnails.
+Extra Networks Drawer opens your LoRA and other model lists on the right. Find models while keeping your prompts and generation settings in view. You can also browse the list without leaving Checkpoint Merger or Civitai Helper.
+
+Use Expand thumbnails to widen the model grid and compare more thumbnails at once. Adjust thumbnail size and image position to suit your view. Read the WebUI’s built-in model details beside the card list. Drag the divider to give the details more room. Use Expand gallery to give the generation results the full browser width and get a larger view of the images you generated.
 
 - [Buy on BOOTH · ¥480 JPY digital download](https://booth.pm/en/items/9343795?utm_source=github&utm_medium=referral&utm_campaign=extra_networks_drawer)
 - [Features and installation](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/drawer-guide-english-web) · [Full English demo](https://youtu.be/iHnX0AiiHcQ)
@@ -89,7 +93,7 @@ The Drawer ZIP includes three optional helper extensions.
 Folder Search and VAE / Text Encoder Responsive Fix are for Forge-based WebUIs. A1111 users can skip them.
 
 **Drawer Favorites (planned separate add-on, ¥240 JPY)**  
-Star, pin, reorder, and hide model cards, or filter the list to show only favorites. A separate BOOTH release depends on how many people register their interest. Registration is free and carries no obligation to buy. [Features and interest registration](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/favorites-english)
+Drawer Favorites is an add-on that makes your models easier to find. Star or pin the cards you use often, and hide cards you rarely need. You can also rearrange the cards and save just their order, then restore it on another computer or WebUI. Set up the model files separately on the destination. A separate BOOTH release depends on how many people register their interest. Registration is free and carries no obligation to buy. [Features and interest registration](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/favorites-english)
 
 ### Projects in development and testing
 
