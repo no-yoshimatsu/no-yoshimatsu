@@ -54,6 +54,8 @@ Drawer Favoritesは、よく使うモデルを見つけやすくする、Drawer�
 
 Gallery／Slideshow向けには、再生リストを保存する **Browse Option**、形式の追加やPDF表示に対応する **Media Option**、再生ウィンドウをまとめて操作する **Remote Option**、保存先フォルダーを開いて対象ファイルを選択する **Standard Explorer Foreground** も制作しています。
 
+Gallery、Slideshow、Browse Option、Media Option、Remote Optionの配布準備を進めています。2026年12月28日に、Windows 11の公式Forge Neo 2.34、EasyForgeNeo 2.34、AUTOMATIC1111 v1.10.1、元のStable Diffusion WebUI Forgeで、PDFを削除し、別のJPEGの削除をキャンセルしてからUndoでPDFを復元する操作を確認しました。
+
 [Ko-fiで開発を支援する](https://ko-fi.com/noyoshimatsu)（任意）
 
 ## English
@@ -103,5 +105,7 @@ Drawer Favorites is an add-on that makes your models easier to find. Star or pin
 - **Floating View** — Keep the live preview visible when switching main tabs. The panel can be moved, resized, or collapsed.
 
 Related tools include **Browse Option** for saved playlists, **Media Option** for additional file formats and PDF viewing, **Remote Option** for managing slideshow windows, and **Standard Explorer Foreground** for opening the containing folder and selecting the file in Windows Explorer.
+
+The Gallery bundle is in preparation. On December 28, 2026, I verified PDF deletion, cancellation of a separate JPEG deletion, and PDF restoration with Undo on Windows 11 in official Forge Neo 2.34, EasyForgeNeo 2.34, AUTOMATIC1111 v1.10.1, and the original Stable Diffusion WebUI Forge.
 
 [Support development on Ko-fi](https://ko-fi.com/noyoshimatsu) (optional)
