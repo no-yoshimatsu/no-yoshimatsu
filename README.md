@@ -45,7 +45,7 @@ Folder SearchとVAE / Text Encoder Responsive FixはForge系向けです。A1111
 **Drawer Favorites（別売予定・240円）**  
 Drawer Favoritesは、よく使うモデルを見つけやすくする、Drawerの追加オプションです。カードに★を付けたり、ピン留めしたり、使わないカードを隠したりできます。好きな順番に並べ替えることもでき、カードの並び順だけを保存して、別のパソコンやWebUIで戻せます。使うモデルは、移行先にも別途用意してください。購入希望が十分に集まればBOOTHで別売します。希望登録に支払いや購入義務はありません。[Drawer Favorites公式ガイド・動作確認・購入希望（日本語）](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/favorites-)
 
-v0.1.2では、txt2img／img2imgで保存したCUSTOM順を、対象タブがある環境でCheckpoint Merger、Civitai Helper、CivitAI Browser NeoのDrawerにも反映できます。Windows 11の公式Forge Neo 2.34、EasyForgeNeo 2.34、元ForgeでCheckpointsの保存順を確認しました。AUTOMATIC1111ではCheckpoint Mergerで確認しました。
+v0.1.2では、txt2img／img2imgで保存したCUSTOM順を、対象タブがある環境でCheckpoint Merger、Civitai Helper、CivitAI Browser NeoのDrawerにも反映できます。Windows 11の公式Forge Neo 2.34、EasyForgeNeo 2.34、Stable Diffusion WebUI ForgeでCheckpointsの保存順を確認しました。AUTOMATIC1111ではCheckpoint Mergerで確認しました。
 
 ### 開発・検証中の制作実績
 
@@ -99,7 +99,7 @@ Folder Search and VAE / Text Encoder Responsive Fix are for Forge-based WebUIs. 
 **Drawer Favorites (planned separate add-on, ¥240 JPY)**  
 Drawer Favorites is an add-on that makes your models easier to find. Star or pin the cards you use often, and hide cards you rarely need. You can also rearrange the cards and save just their order, then restore it on another computer or WebUI. Set up the model files separately on the destination. A separate BOOTH release depends on how many people register their interest. Registration is free and carries no obligation to buy. [Drawer Favorites official guide, compatibility checks, and interest registration (English)](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/favorites-english)
 
-In v0.1.2, the Drawer can use the CUSTOM order saved in txt2img or img2img in Checkpoint Merger, Civitai Helper, and CivitAI Browser Neo when those tabs are available. We confirmed the saved Checkpoints order on Windows 11 in official Forge Neo 2.34, EasyForgeNeo 2.34, and original Forge. We also verified Checkpoint Merger on AUTOMATIC1111.
+In v0.1.2, the Drawer can use the CUSTOM order saved in txt2img or img2img in Checkpoint Merger, Civitai Helper, and CivitAI Browser Neo when those tabs are available. We confirmed the saved Checkpoints order on Windows 11 in official Forge Neo 2.34, EasyForgeNeo 2.34, and Stable Diffusion WebUI Forge. We also verified Checkpoint Merger on AUTOMATIC1111.
 
 ### Projects in development and testing
 
