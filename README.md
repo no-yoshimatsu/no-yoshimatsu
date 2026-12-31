@@ -47,7 +47,7 @@ Drawer Favoritesは、よく使うモデルを見つけやすくする、Drawer�
 
 v0.1.2では、txt2img／img2imgで保存したCUSTOM順を、対象タブがある環境でCheckpoint Merger、Civitai Helper、CivitAI Browser NeoのDrawerにも反映できます。Windows 11の公式Forge Neo 2.34、EasyForgeNeo 2.34、Stable Diffusion WebUI ForgeでCheckpointsの保存順を確認しました。AUTOMATIC1111ではCheckpoint Mergerで確認しました。
 
-v0.1.3では、Textual Inversionの子フォルダーでもカードを並べ替えて保存できます。Windows 11の4環境で、txt2imgで保存した順番でimg2imgでもカードが並ぶことを確認しました。
+v0.1.3では、Textual Inversionの子フォルダーごとに、カードを好きな順番に並べ替えて保存できます。Windows 11の4環境で確認しました。
 
 ### 開発・検証中の制作実績
 
@@ -103,7 +103,7 @@ Drawer Favorites is an add-on that makes your models easier to find. Star or pin
 
 In v0.1.2, the Drawer can use the CUSTOM order saved in txt2img or img2img in Checkpoint Merger, Civitai Helper, and CivitAI Browser Neo when those tabs are available. We confirmed the saved Checkpoints order on Windows 11 in official Forge Neo 2.34, EasyForgeNeo 2.34, and Stable Diffusion WebUI Forge. We also verified Checkpoint Merger on AUTOMATIC1111.
 
-v0.1.3 lets you arrange and save the cards in Textual Inversion subfolders. On four Windows 11 setups, we verified that the cards appeared in img2img in the same order as saved in txt2img.
+v0.1.3 lets you arrange and save the card order for each Textual Inversion subfolder. We verified this on four Windows 11 setups.
 
 ### Projects in development and testing
 
