@@ -25,6 +25,7 @@ Expand thumbnailsでモデル一覧を横に広げ、一度に多くのサムネ
 - [Extra Networks Drawer公式ガイド・導入手順（日本語）](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/drawer-web) · [総合デモ](https://youtu.be/dReBnJXHYC4)
 - WindowsのAUTOMATIC1111（A1111）、Stable Diffusion WebUI Forge、Forge Neo、EasyForgeNeoで基本動作を確認しました。検証バージョンと導入手順はBOOTHの商品説明に記載しています。
 - **v0.1.1**で、同梱ファイルの不足によるCivitai Browser Neo連携の起動エラーを修正しました。Windowsの公式Forge Neo 2.34とEasyForgeNeo（Forge Neo 2.34）で、起動とtxt2img・img2imgのNetworks開閉を確認しました。
+- **v0.1.3**で、Checkpoint Mergerの右側のDrawerで検索欄と並べ替えボタンが隠れる問題を修正しました。Windows 11の公式Forge Neo、EasyForgeNeo、Stable Diffusion WebUI Forge、AUTOMATIC1111で、img2imgから切り替えても表示されることを確認しました。
 
 **無料配布中のツール**
 
@@ -81,6 +82,7 @@ Use Expand thumbnails to widen the model grid and compare more thumbnails at onc
 - [Extra Networks Drawer official guide and installation (English)](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/drawer-guide-english-web) · [Full English demo](https://youtu.be/iHnX0AiiHcQ)
 - Basic operation was tested on Windows with AUTOMATIC1111 (A1111), Stable Diffusion WebUI Forge, Forge Neo, and EasyForgeNeo. The BOOTH listing covers the tested versions and installation steps.
 - **v0.1.1** restores the missing compatibility file that caused a startup error in the Civitai Browser Neo integration. The package was tested on Windows with official Forge Neo 2.34 and EasyForgeNeo running Forge Neo 2.34 for startup and opening and closing Networks in txt2img and img2img.
+- **v0.1.3** fixes hidden search and sort controls in the right Drawer on Checkpoint Merger. On Windows 11, we verified that the controls remain visible when switching from img2img in official Forge Neo, EasyForgeNeo, Stable Diffusion WebUI Forge, and AUTOMATIC1111.
 
 **Free downloads**
 
